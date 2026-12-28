@@ -111,13 +111,6 @@
           "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building"
         },
         {
-          "cve": "CVE-2026-71491",
-          "cvss3": 7.5,
-          "public_date": "2026-08-17",
-          "severity": "Important",
-          "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping"
-        },
-        {
           "cve": "CVE-2026-119380",
           "cvss3": 7.1,
           "public_date": "2026-12-15",
@@ -135,7 +128,7 @@
       "release_date": "2026-12-16",
       "severity_counts": [
         {
-          "count": 13,
+          "count": 12,
           "severity": "Important"
         },
         {
@@ -2827,52 +2820,6 @@
       "status": "Affected",
       "summary": "aiohttp: Denial of Service via malformed HTTP responses",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-71491",
-      "cvss3": 7.5,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:116233",
-          "release_date": "2026-12-16"
-        },
-        {
-          "advisory": "RHSA-2026:71177",
-          "release_date": "2026-09-23"
-        },
-        {
-          "advisory": "RHSA-2026:71112",
-          "release_date": "2026-09-23"
-        },
-        {
-          "advisory": "RHSA-2026:67279",
-          "release_date": "2026-09-14"
-        }
-      ],
-      "open": [
-        {
-          "package": "aap-cloud-billing",
-          "state": "Affected"
-        },
-        {
-          "package": "ansible-dev-tools",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-08-17",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "automation-dashboard",
-          "state": "Affected"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-71888",
@@ -6715,7 +6662,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-25T14:44:17Z",
+  "last_updated": "2026-12-28T17:43:55Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

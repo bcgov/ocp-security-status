@@ -3306,44 +3306,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-71491",
-      "cvss3": 7.5,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:71179",
-          "release_date": "2026-09-23"
-        },
-        {
-          "advisory": "RHSA-2026:71113",
-          "release_date": "2026-09-23"
-        }
-      ],
-      "open": [
-        {
-          "package": "ansible-dev-tools",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-08-17",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "automation-dashboard",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-78677",
       "cvss3": 7.5,
       "fixes": [
@@ -7058,7 +7020,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-25T14:44:17Z",
+  "last_updated": "2026-12-28T17:43:55Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

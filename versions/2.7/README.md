@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 25, 2026 at 14:44 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 28, 2026 at 17:43 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -13,7 +13,7 @@
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
 | [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **20** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **221** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **220** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -52,7 +52,7 @@ Advisories released in the last 30 days with fixes for AAP 2.7. Advisories with 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
 | [RHSA-2026:118860](https://access.redhat.com/errata/RHSA-2026:118860) | 2026-12-18 | 2 (2 Important) |  |
-| [RHSA-2026:116233](https://access.redhat.com/errata/RHSA-2026:116233) | 2026-12-16 | 14 (13 Important, 1 Moderate) |  |
+| [RHSA-2026:116233](https://access.redhat.com/errata/RHSA-2026:116233) | 2026-12-16 | 13 (12 Important, 1 Moderate) |  |
 | [RHSA-2026:115963](https://access.redhat.com/errata/RHSA-2026:115963) | 2026-12-15 | 3 (3 Important) |  |
 | [RHSA-2026:109836](https://access.redhat.com/errata/RHSA-2026:109836) | 2026-12-07 | 34 (34 Important) |  |
 
@@ -138,7 +138,6 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [CVE-2026-16221](https://access.redhat.com/security/cve/CVE-2026-16221) | Important | 7.5 | fast-uri: Security policy bypass due to URL parsing inconsistency |
 | [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability |
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building |
-| [CVE-2026-71491](https://access.redhat.com/security/cve/CVE-2026-71491) | Important | 7.5 | sqlparse: Denial of Service via quadratic CPU consumption in comment grouping |
 | [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path |
 

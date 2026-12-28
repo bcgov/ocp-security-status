@@ -3020,26 +3020,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-71491",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-08-17",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "automation-dashboard",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-87819",
       "cvss3": 7.5,
       "fixes": [],
@@ -4036,7 +4016,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-24T14:48:35Z",
+  "last_updated": "2026-12-28T17:43:55Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
