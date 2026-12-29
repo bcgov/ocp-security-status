@@ -18,36 +18,38 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 29, 2026 at 15:44 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 29, 2026 at 22:31 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 4 | 20 | [221](./versions/2.7/open-cves.md) | 0 |
-| [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 3 | 20 | [216](./versions/2.6/open-cves.md) | 1 |
-| [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 2 | 23 | [170](./versions/2.5/open-cves.md) | 1 |
-| [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 1 | 21 | [145](./versions/2.4/open-cves.md) | 1 |
+| [OCP 5.0](./versions/5.0/README.md) | Full Support | 5 | 12 | 329 | [962](./versions/5.0/open-cves.md) | 0 |
+| [OCP 4.22](./versions/4.22/README.md) | Full Support | 6 | 13 | 329 | [962](./versions/4.22/open-cves.md) | 0 |
+| [OCP 4.21](./versions/4.21/README.md) | Maintenance Support | 6 | 12 | 329 | [962](./versions/4.21/open-cves.md) | 0 |
+| [OCP 4.20](./versions/4.20/README.md) | Maintenance Support | 6 | 12 | 329 | [962](./versions/4.20/open-cves.md) | 0 |
+| [OCP 4.19](./versions/4.19/README.md) | Maintenance Support | 6 | 13 | 329 | [962](./versions/4.19/open-cves.md) | 0 |
+| [OCP 4.18](./versions/4.18/README.md) | Extended Support | 5 | 12 | 329 | [962](./versions/4.18/open-cves.md) | 0 |
 
 ### Recent security bulletins
 
-Whether each bulletin affects the latest AAP images or AAP packages, per version. Bulletins usually list only RHEL for packages that AAP images inherit from RHEL.
+Whether each bulletin affects the latest OCP images or OCP packages, per version. Bulletins usually list only RHEL for packages that OCP images inherit from RHEL.
 
-| Bulletin | Severity | Published | AAP 2.7 | AAP 2.6 | AAP 2.5 | AAP 2.4 |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [RHSB-2026-023](https://access.redhat.com/security/vulnerabilities/RHSB-2026-023) Multiple vulnerabilities, December 2026 release - PHP | Important | 2026-12-17 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-024](https://access.redhat.com/security/vulnerabilities/RHSB-2026-024) kTLS Local Privilege Escalation - Linux Kernel ("DirtyWrap") | Important | 2026-12-16 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | Important | 2026-12-08 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) Heap overflow - nginx HTTP/2 ("NGINX2Root") | Critical | 2026-11-18 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-018](https://access.redhat.com/security/vulnerabilities/RHSB-2026-018) Remote Code Execution via memory corruption on x86-64 systems - OpenJDK ("java4shell") | Critical | 2026-11-17 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-017](https://access.redhat.com/security/vulnerabilities/RHSB-2026-017) Remote Code Execution - Apache HTTP Server | Critical | 2026-11-11 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) Multiple kernel vulnerabilities | Important | 2026-11-07 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) Out-of-Bounds Write - Google Brotli Decoder ("node2shell") | Important | 2026-10-22 | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages | ⚠️ 1 image | ⚠️ 1 image |
-| [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | Not found | ⚠️ 2 images | ⚠️ 1 image | ⚠️ 1 image |
-| [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | Not found | Not found | Not found | Not found |
+| Bulletin | Severity | Published | OCP 5.0 | OCP 4.22 | OCP 4.21 | OCP 4.20 | OCP 4.19 | OCP 4.18 |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [RHSB-2026-023](https://access.redhat.com/security/vulnerabilities/RHSB-2026-023) Multiple vulnerabilities, December 2026 release - PHP | Important | 2026-12-17 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-024](https://access.redhat.com/security/vulnerabilities/RHSB-2026-024) kTLS Local Privilege Escalation - Linux Kernel ("DirtyWrap") | Important | 2026-12-16 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | Important | 2026-12-08 | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages |
+| [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | Not found |
+| [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) Heap overflow - nginx HTTP/2 ("NGINX2Root") | Critical | 2026-11-18 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-018](https://access.redhat.com/security/vulnerabilities/RHSB-2026-018) Remote Code Execution via memory corruption on x86-64 systems - OpenJDK ("java4shell") | Critical | 2026-11-17 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-017](https://access.redhat.com/security/vulnerabilities/RHSB-2026-017) Remote Code Execution - Apache HTTP Server | Critical | 2026-11-11 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) Multiple kernel vulnerabilities | Important | 2026-11-07 | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages |
+| [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) Out-of-Bounds Write - Google Brotli Decoder ("node2shell") | Important | 2026-10-22 | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages |
+| [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | Not found | Not found | Not found | Not found | Not found | Not found |
+| [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | Not found | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages |
+| [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages | ✅ Fixed in OCP packages |
 
-⚠️ *N images*: the latest AAP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in AAP packages*: Red Hat lists AAP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
+⚠️ *N images*: the latest OCP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in OCP packages*: Red Hat lists OCP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
 
 [comment]: <> (END Ansible Managed)
 

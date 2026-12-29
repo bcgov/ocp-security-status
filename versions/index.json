@@ -1,0 +1,207 @@
+{
+  "bulletins": [
+    {
+      "cves": [],
+      "date": "2026-12-17",
+      "id": "RHSB-2026-023",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Multiple vulnerabilities, December 2026 release - PHP",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+    },
+    {
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "date": "2026-12-16",
+      "id": "RHSB-2026-024",
+      "nickname": "DirtyWrap",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "kTLS Local Privilege Escalation - Linux Kernel",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
+    },
+    {
+      "cves": [
+        "CVE-2026-133354"
+      ],
+      "date": "2026-12-08",
+      "id": "RHSB-2026-022",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "cves": [
+        "CVE-2026-132825"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-021",
+      "nickname": "ruby2shell",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "One-byte heap overflow - ruby",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-021"
+    },
+    {
+      "cves": [
+        "CVE-2026-115560",
+        "CVE-2026-126714",
+        "CVE-2026-129182",
+        "CVE-2026-129289",
+        "CVE-2026-129474",
+        "CVE-2026-129481",
+        "CVE-2026-129496"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-020",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Multiple vulnerabilities - PHP",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-020"
+    },
+    {
+      "cves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "date": "2026-11-18",
+      "id": "RHSB-2026-019",
+      "nickname": "NGINX2Root",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Heap overflow - nginx HTTP/2",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-019"
+    },
+    {
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "date": "2026-11-17",
+      "id": "RHSB-2026-018",
+      "nickname": "java4shell",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Remote Code Execution via memory corruption on x86-64 systems - OpenJDK",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-018"
+    },
+    {
+      "cves": [
+        "CVE-2026-119618"
+      ],
+      "date": "2026-11-11",
+      "id": "RHSB-2026-017",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Remote Code Execution - Apache HTTP Server",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-017"
+    },
+    {
+      "cves": [
+        "CVE-2026-99284",
+        "CVE-2026-99388"
+      ],
+      "date": "2026-11-07",
+      "id": "RHSB-2026-014",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Multiple kernel vulnerabilities",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-014"
+    },
+    {
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "date": "2026-10-22",
+      "id": "RHSB-2026-015",
+      "nickname": "node2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Out-of-Bounds Write - Google Brotli Decoder",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-015"
+    },
+    {
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "CVE-2026-115560"
+      ],
+      "date": "2026-10-21",
+      "id": "RHSB-2026-013",
+      "nickname": "php2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Request handling memory corruption - php",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-013"
+    },
+    {
+      "cves": [
+        "CVE-2026-91403",
+        "CVE-2026-111943",
+        "CVE-2026-113812",
+        "CVE-2026-114406"
+      ],
+      "date": "2026-10-20",
+      "id": "RHSB-2026-012",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Certificate compromise - eMudhra",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+    },
+    {
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "date": "2026-10-15",
+      "id": "RHSB-2026-016",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Use-after-free - Linux kernel IPv4",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
+    }
+  ],
+  "last_updated": "2026-12-29T22:31:28Z",
+  "settings": {
+    "bulletins": true,
+    "container_images": true,
+    "days_bulletins": 90,
+    "days_fixed": 30,
+    "days_open": 730,
+    "days_published": 30,
+    "image_severities": [
+      "Critical"
+    ],
+    "min_cvss_score": 8.0,
+    "severities": [
+      "critical",
+      "important"
+    ]
+  },
+  "support_phases": {
+    "4.18": "Extended Support",
+    "4.19": "Maintenance Support",
+    "4.20": "Maintenance Support",
+    "4.21": "Maintenance Support",
+    "4.22": "Full Support",
+    "5.0": "Full Support"
+  },
+  "versions": [
+    "5.0",
+    "4.22",
+    "4.21",
+    "4.20",
+    "4.19",
+    "4.18"
+  ]
+}
