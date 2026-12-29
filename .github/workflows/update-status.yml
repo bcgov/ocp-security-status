@@ -1,4 +1,4 @@
-# Refresh AAP security status data and generated Markdown, then commit to main if anything changed.
+# Refresh OCP security status data and generated Markdown, then commit to main if anything changed.
 # Runs daily and on demand. Every source is public, so no secrets are needed.
 name: Update security status
 
