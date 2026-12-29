@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 # Copyright (c) 2026 Lenny Shirley
 # MIT License (see LICENSE)
-"""Collect per-version security status for Red Hat Ansible Automation Platform from public Red Hat data."""
+"""Collect per-version security status for Red Hat Openshift Container Platform from public Red Hat data."""
 
 from __future__ import absolute_import, division, print_function
 __metaclass__ = type
