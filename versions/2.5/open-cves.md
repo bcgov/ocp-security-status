@@ -3,18 +3,18 @@
 
 [← AAP 2.5 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 28, 2026 at 17:43 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 29, 2026 at 15:44 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**169** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.5: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**170** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.5: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 44 | Red Hat lists the AAP 2.5 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 45 | Red Hat lists the AAP 2.5 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.5. |
 | [Fix deferred](#fix-deferred) | 30 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 93 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -57,6 +57,7 @@ Red Hat lists the AAP 2.5 package or image as affected. A fix is expected.
 | [CVE-2026-59886](https://access.redhat.com/security/cve/CVE-2026-59886) | Important | 7.5 | 2026-07-14 | pyasn1: Denial of Service via crafted ASN.1 REAL values | ee-supported (Affected) |  | [RHSA-2026:59159](https://access.redhat.com/errata/RHSA-2026:59159), [RHSA-2026:59135](https://access.redhat.com/errata/RHSA-2026:59135), [RHSA-2026:50319](https://access.redhat.com/errata/RHSA-2026:50319) |
 | [CVE-2026-59893](https://access.redhat.com/security/cve/CVE-2026-59893) | Important | 7.5 | 2026-08-17 | sqlparse: Denial of Service via inefficient SQL parsing | ansible-dev-tools, eda-controller (Affected) | automation-dashboard (Affected) | [RHSA-2026:71210](https://access.redhat.com/errata/RHSA-2026:71210), [RHSA-2026:71114](https://access.redhat.com/errata/RHSA-2026:71114) |
 | [CVE-2026-69244](https://access.redhat.com/security/cve/CVE-2026-69244) | Important | 7.5 | 2026-08-03 | aiohttp: Denial of Service via malformed HTTP responses | de-minimal, ee-supported (Affected) |  | [RHSA-2026:59159](https://access.redhat.com/errata/RHSA-2026:59159), [RHSA-2026:59135](https://access.redhat.com/errata/RHSA-2026:59135) |
+| [CVE-2026-71491](https://access.redhat.com/security/cve/CVE-2026-71491) | Important | 7.5 | 2026-08-17 | sqlparse: Denial of Service via quadratic CPU consumption in comment grouping | ansible-dev-tools, controller, eda-controller (Affected) | automation-controller, automation-dashboard (Affected) | [RHSA-2026:71210](https://access.redhat.com/errata/RHSA-2026:71210), [RHSA-2026:71114](https://access.redhat.com/errata/RHSA-2026:71114) |
 | [CVE-2026-78677](https://access.redhat.com/security/cve/CVE-2026-78677) | Important | 7.5 | 2026-08-25 | GitPython: Arbitrary Code Execution via Path Traversal | hub (Affected) |  | [RHSA-2026:59135](https://access.redhat.com/errata/RHSA-2026:59135) |
 | [CVE-2026-84445](https://access.redhat.com/security/cve/CVE-2026-84445) | Important | 7.5 | 2026-09-14 | gRPC-Go: Denial of Service via malformed RPC requests | ee-supported (Affected); controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Fix deferred) |  |  |
 | [CVE-2026-87819](https://access.redhat.com/security/cve/CVE-2026-87819) | Important | 7.5 | 2026-09-09 | GitPython: Denial of Service via crafted commit author field | hub (Affected) | automation-controller (Affected) | [RHSA-2026:71210](https://access.redhat.com/errata/RHSA-2026:71210), [RHSA-2026:71114](https://access.redhat.com/errata/RHSA-2026:71114) |

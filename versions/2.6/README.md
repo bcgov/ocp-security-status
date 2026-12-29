@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 28, 2026 at 17:43 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 29, 2026 at 15:44 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -13,7 +13,7 @@
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **20** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **215** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **216** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
