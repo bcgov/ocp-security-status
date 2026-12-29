@@ -1,4 +1,4 @@
-# Ansible Automation Platform - Security Status
+# Openshift Container Platform - Security Status
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/lennysh/aap-security-status.svg)](https://github.com/lennysh/aap-security-status/commits/main) [![GitHub license](https://img.shields.io/github/license/lennysh/aap-security-status.svg)](https://github.com/lennysh/aap-security-status/blob/main/LICENSE) [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/lennysh/aap-security-status/pulls) ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/lennysh/aap-security-status/update-status.yml)
 
@@ -89,8 +89,8 @@ The **Update security status** workflow runs daily and can be started manually. 
 
 ```bash
 pip install -r requirements.txt
-ansible-playbook security_status.yml   # collect data
-ansible-playbook md_generator.yml      # regenerate Markdown
+ansible-playbook -i inventory/localhost security_status.yml   # collect data
+ansible-playbook -i inventory/localhost md_generator.yml      # regenerate Markdown
 ```
 
 ### Settings
