@@ -10,20 +10,20 @@ __metaclass__ = type
 DOCUMENTATION = r'''
 ---
 module: aap_security_status
-short_description: Per-version AAP security status from public Red Hat data
+short_description: Per-version OCP security status from public Red Hat data
 description:
-  - Combines three public sources into one report per AAP minor version.
+  - Combines three public sources into one report per OCP minor version.
   - B(Security Data API) (C(/hydra/rest/securitydata/cve.json)), queried with a server-side product filter
     by severity and by CVSSv3 score, with pagination. Gives recent fixes (grouped by advisory) and newly
     published CVEs that still have open packages.
   - B(Security Bulletins) (U(https://access.redhat.com/security/vulnerabilities)), the high-profile named
-    vulnerabilities. Each bulletin gets an AAP impact per version, even when the bulletin does not list AAP.
+    vulnerabilities. Each bulletin gets an OCP impact per version, even when the bulletin does not list OCP.
   - B(Container Catalog) (U(https://catalog.redhat.com/api/containers/v1)), the CVEs Red Hat reports for the
-    latest published image in each C(ansible-automation-platform-NN/*) repository. This catches CVEs AAP
+    latest published image in each C(openshiftNN/*) repository. This catches CVEs OCP
     inherits from RHEL packages (for example nginx), which the Security Data API files under RHEL only.
-  - Fixed versions are parsed from release CPEs (C(ansible_automation_platform:2.6::el9)), not product names,
-    because some non-AAP products are labelled "Red Hat Ansible Automation Platform 2.2".
-  - Open versions come from package prefixes (C(ansible-automation-platform-26/...)). Open packages with no
+  - Fixed versions are parsed from release CPEs (C(openshift:4.20::el9)), not product names,
+    because some non-OCP products are labelled "Red Hat OpenShift Container Platform 4.20".
+  - Open versions come from package prefixes (C(openshift-4.20-/...)). Open packages with no
     version prefix (RPM names) are reported as unversioned.
   - API responses are cached on disk.
 options:
@@ -61,7 +61,7 @@ options:
   days_open:
     description: >-
       Report every CVE published within this many days that is still open (the "all open CVEs" list).
-      Two years captures nearly all open AAP CVEs.
+      Two years captures nearly all open OCP CVEs.
     type: int
     default: 730
   lookback_days:
@@ -133,7 +133,7 @@ author:
 '''
 
 EXAMPLES = r'''
-- name: Collect AAP security status
+- name: Collect OCP security status
   aap_security_status:
     min_version: "2.4"
   register: status
@@ -175,12 +175,12 @@ SECDATA = "https://access.redhat.com/hydra/rest/securitydata"
 CATALOG = "https://catalog.redhat.com/api/containers/v1"
 LIFECYCLE = "https://access.redhat.com/product-life-cycles/api/v1/products"
 BULLETINS = "https://access.redhat.com/security/vulnerabilities"
-PRODUCT = "Ansible Automation Platform"
-LIFECYCLE_PRODUCT = "Red Hat Ansible Automation Platform"
-CPE_PREFIX = "cpe:/a:redhat:ansible_automation_platform"
-CPE_VERSION = re.compile(r"^cpe:/a:redhat:ansible_automation_platform(?:_[a-z]+)?:(\d+\.\d+)")
-PKG_VERSION = re.compile(r"^ansible-automation-platform-(\d)(\d+)/")
-AGENT = "aap-security-status/1.0 (+https://github.com/lennysh/aap-security-status)"
+PRODUCT = "Red Hat OpenShift Container Platform"
+LIFECYCLE_PRODUCT = "Red Hat OpenShift Container Platform"
+CPE_PREFIX = "cpe:/a:redhat:openshift"
+CPE_VERSION = re.compile(r"^cpe:/a:redhat:openshift?:(\d+\.\d+)")
+PKG_VERSION = re.compile(r"^openshift-(\d)(\d+)/")
+AGENT = "ocp-security-status/1.0 (+https://github.com/bcgov/ocp-security-status)"
 SEVERITY_RANK = {"critical": 0, "important": 1, "moderate": 2, "low": 3}
 
 
@@ -280,7 +280,7 @@ def rpm_advisory(adv_id, adv_type):
 # --------------------------------------------------------------------------- per-CVE analysis
 
 def analyze(d, opts):
-    """Return ({version: {"fixes": {rhsa: date}, "open": {pkg: state}}}, [unversioned open]) for AAP entries."""
+    """Return ({version: {"fixes": {rhsa: date}, "open": {pkg: state}}}, [unversioned open]) for OCP entries."""
     per_version, unversioned = {}, {}
     for rel in d.get("affected_release") or []:
         m = CPE_VERSION.match(rel.get("cpe") or "")
@@ -495,7 +495,7 @@ def run_module():
                            if "end of life" not in ph.lower() and vkey(v) >= vkey(p["min_version"]) and v not in p["exclude_versions"]),
                           key=vkey, reverse=True)
     if not versions:
-        module.fail_json(msg="No AAP versions to report (lifecycle discovery returned none and versions is empty).", warnings_list=warnings)
+        module.fail_json(msg="No OCP versions to report (lifecycle discovery returned none and versions is empty).", warnings_list=warnings)
 
     # 1. Security Data API candidates
     try:
@@ -528,7 +528,7 @@ def run_module():
     if p["container_images"]:
         def repos_for(version):
             explicit = p["images"].get(version)
-            ns = "ansible-automation-platform-%s" % version.replace(".", "")
+            ns = "openshift-%s" % version.split('.')[0]
             if explicit:
                 out = {}
                 for r in explicit:
@@ -649,7 +649,7 @@ def run_module():
                                        aap_tracked=bool(cve in analyzed and analyzed[cve][0].get(v))))
         image_findings.sort(key=lambda c: (not c["bulletins"],) + rank(c))
 
-        # Bulletins with AAP impact for this version
+        # Bulletins with OCP impact for this version
         v_bulletins = []
         for b in bulletins:
             product, unversioned_open, rhel = {}, {}, False
