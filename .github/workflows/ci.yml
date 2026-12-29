@@ -52,7 +52,7 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Regenerate markdown from committed data
-        run: ansible-playbook -i inventory/localhostmd_generator.yml
+        run: ansible-playbook -i inventory/localhost md_generator.yml
 
       - name: Fail if generated files are out of date
         run: |
