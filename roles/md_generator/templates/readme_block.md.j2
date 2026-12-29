@@ -6,22 +6,22 @@
 | :-- | :-- | --: | --: | --: | --: | --: |
 {% for v in md_generator_versions %}
 {% set affecting = v.bulletins | selectattr('aap.images') | list + (v.bulletins | rejectattr('aap.images') | selectattr('aap.product') | list) %}
-| [AAP {{ v.version }}](./versions/{{ v.version }}/README.md) | {{ v.support_phase }} | {{ affecting | length if s.bulletins else 'n/a' }} | {{ v.advisories | length }} | {{ v.open_issues | length }} | [{{ v.all_open | length }}](./versions/{{ v.version }}/open-cves.md) | {{ (v.image_findings | selectattr('severity', 'equalto', 'Critical') | list | length) if s.container_images else 'n/a' }} |
+| [OCP {{ v.version }}](./versions/{{ v.version }}/README.md) | {{ v.support_phase }} | {{ affecting | length if s.bulletins else 'n/a' }} | {{ v.advisories | length }} | {{ v.open_issues | length }} | [{{ v.all_open | length }}](./versions/{{ v.version }}/open-cves.md) | {{ (v.image_findings | selectattr('severity', 'equalto', 'Critical') | list | length) if s.container_images else 'n/a' }} |
 {% endfor %}
 {% if s.bulletins and md_generator_index.bulletins %}
 
 ### Recent security bulletins
 
-Whether each bulletin affects the latest AAP images or AAP packages, per version. Bulletins usually list only RHEL for packages that AAP images inherit from RHEL.
+Whether each bulletin affects the latest OCP images or OCP packages, per version. Bulletins usually list only RHEL for packages that OCP images inherit from RHEL.
 
-| Bulletin | Severity | Published |{% for v in md_generator_versions %} AAP {{ v.version }} |{% endfor %}
+| Bulletin | Severity | Published |{% for v in md_generator_versions %} OCP {{ v.version }} |{% endfor %}
 
 | :-- | :-- | :-- |{% for v in md_generator_versions %} :-- |{% endfor %}
 
 {% for b in md_generator_index.bulletins %}
-| [{{ b.id }}]({{ b.url }}) {{ m.md(b.title) }}{% if b.nickname %} ("{{ b.nickname }}"){% endif %} | {{ b.severity }} | {{ b.date }} |{% for v in md_generator_versions %}{% set vb = v.bulletins | selectattr('id', 'equalto', b.id) | first %} {% set open = vb.aap.product | selectattr('open') | list %}{% if vb.aap.images %}⚠️ {{ vb.aap.images | length }} image{{ 's' if vb.aap.images | length != 1 }}{% elif open %}⚠️ Open in AAP packages{% elif vb.aap.product %}✅ Fixed in AAP packages{% else %}Not found{% endif %} |{% endfor %}
+| [{{ b.id }}]({{ b.url }}) {{ m.md(b.title) }}{% if b.nickname %} ("{{ b.nickname }}"){% endif %} | {{ b.severity }} | {{ b.date }} |{% for v in md_generator_versions %}{% set vb = v.bulletins | selectattr('id', 'equalto', b.id) | first %} {% set open = vb.aap.product | selectattr('open') | list %}{% if vb.aap.images %}⚠️ {{ vb.aap.images | length }} image{{ 's' if vb.aap.images | length != 1 }}{% elif open %}⚠️ Open in OCP packages{% elif vb.aap.product %}✅ Fixed in OCP packages{% else %}Not found{% endif %} |{% endfor %}
 
 {% endfor %}
 
-⚠️ *N images*: the latest AAP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in AAP packages*: Red Hat lists AAP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
+⚠️ *N images*: the latest OCP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in OCP packages*: Red Hat lists OCP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
 {% endif %}

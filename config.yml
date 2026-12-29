@@ -5,7 +5,7 @@
 # Versions: empty = every AAP version the Red Hat lifecycle API doesn't list as End of life,
 # from aap_security_status_min_version up. Set an explicit list to pin them.
 aap_security_status_versions: []
-aap_security_status_min_version: "2.4"
+aap_security_status_min_version: "4.18"
 aap_security_status_exclude_versions: []
 
 # Which CVEs qualify: Red Hat severity, or CVSSv3 score at or above this value.

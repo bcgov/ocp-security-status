@@ -171,7 +171,7 @@
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-29T15:44:58Z",
+  "last_updated": "2026-12-29T22:31:28Z",
   "settings": {
     "bulletins": true,
     "container_images": true,
@@ -189,15 +189,19 @@
     ]
   },
   "support_phases": {
-    "2.4": "Maintenance Support",
-    "2.5": "Maintenance Support",
-    "2.6": "Maintenance Support",
-    "2.7": "Full Support"
+    "4.18": "Extended Support",
+    "4.19": "Maintenance Support",
+    "4.20": "Maintenance Support",
+    "4.21": "Maintenance Support",
+    "4.22": "Full Support",
+    "5.0": "Full Support"
   },
   "versions": [
-    "2.7",
-    "2.6",
-    "2.5",
-    "2.4"
+    "5.0",
+    "4.22",
+    "4.21",
+    "4.20",
+    "4.19",
+    "4.18"
   ]
 }
