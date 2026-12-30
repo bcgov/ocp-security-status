@@ -2228,6 +2228,54 @@
       ]
     },
     {
+      "cve": "CVE-2026-157432",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: SCSI target reservation bypass via incomplete ISID comparison",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157805",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via buffer overflow in mlx5 vDPA driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-158196",
       "cvss3": 8.8,
       "fixes": [],
@@ -3556,6 +3604,30 @@
       ]
     },
     {
+      "cve": "CVE-2026-157427",
+      "cvss3": 8.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: host memory corruption via improper SCSI command buffer handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-63388",
       "cvss3": 8.4,
       "fixes": [],
@@ -4084,10 +4156,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-pipeline-runtime-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -4285,10 +4353,6 @@
         },
         {
           "package": "odh-mod-arch-model-registry",
-          "state": "Affected"
-        },
-        {
-          "package": "odh-operator",
           "state": "Affected"
         },
         {
@@ -4597,6 +4661,30 @@
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157551",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: SCTP authentication bypass via malformed SACK packet validation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
           "state": "Affected"
         },
         {
@@ -5707,6 +5795,46 @@
       "severity": "Important",
       "status": "Version not specified",
       "summary": "tun: clear the socket file pointer on release to fix a struct file UAF",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157741",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Memory corruption via buffer overflow in XDP zero-copy packet handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157841",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via use-after-free in IPv4 multicast routing",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -10494,6 +10622,74 @@
       ]
     },
     {
+      "cve": "CVE-2026-146346",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: credential desynchronization via read-only user session keyring lookup",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146366",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Stale memory mappings via improper batched TLB flush counter handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146391",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: information disclosure via use-after-free in TAP driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-146567",
       "cvss3": 7.8,
       "fixes": [],
@@ -10602,6 +10798,26 @@
       ]
     },
     {
+      "cve": "CVE-2026-156717",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Memory corruption via type confusion in 6LoWPAN event handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157256",
       "cvss3": 7.8,
       "fixes": [],
@@ -10626,6 +10842,86 @@
       ]
     },
     {
+      "cve": "CVE-2026-157363",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: memory corruption via improper GPU memory unwinding in Intel Xe driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157373",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: local privilege escalation via relocation writes to read-only memory in i915 GPU driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157377",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "amdkfd: Use-after-free via race condition during process event counting",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157378",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via use-after-free in AMD GPU driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157382",
       "cvss3": 7.8,
       "fixes": [],
@@ -10641,6 +10937,50 @@
         },
         {
           "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157384",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Use-after-free in AMD GPU driver process creation error path",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157385",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Improper GPU memory unmapping via address unit mismatch",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
           "state": "Affected"
         },
         {
@@ -10770,6 +11110,222 @@
       ]
     },
     {
+      "cve": "CVE-2026-157492",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: File system corruption via improper extent block cleanup in ext4 file migration",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157562",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: out-of-bounds memory access via eBPF verifier narrow read handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157572",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via race condition in Virtual Bluetooth Controller driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157597",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Memory corruption via improper memory region re-registration in irdma driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157598",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service in mlx4 RDMA driver via memory region re-registration failure",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157601",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Out-of-bounds write in bnxt_re RoCE driver via improper page list bounds check",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157612",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Out-of-bounds memory access via improper DMA buffer validation in videobuf2",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157671",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service or privilege escalation via use-after-free in net/mlx5e IPsec event handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157678",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via use-after-free in USB xHCI driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157692",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Data corruption via integer truncation in io_uring huge page buffer coalescing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157696",
       "cvss3": 7.8,
       "fixes": [],
@@ -10778,6 +11334,102 @@
       "severity": "Important",
       "status": "Version not specified",
       "summary": "kernel: Memory corruption via non-atomic page table updates in mremap",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157765",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Information disclosure via improper VMID management in KVM ARM64 nested virtualization",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157770",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "KVM arm64: information disclosure via improper page rounding in THP mapping",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157771",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Memory corruption in ARM64 KVM via race condition during memory cleanup",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157776",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Out-of-bounds kernel memory access via ARM floating-point instruction emulation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157831",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Memory corruption via improper memory mapping in vhost-vdpa",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -10814,6 +11466,30 @@
       ]
     },
     {
+      "cve": "CVE-2026-159452",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "SQLite: SQLite before 3.55.0 Heap Buffer Overflow via FTS5 fts5PoslistFilterCallback()",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-160591",
       "cvss3": 7.8,
       "fixes": [],
@@ -10829,6 +11505,46 @@
         },
         {
           "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161615",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: CAN gateway memory corruption via improper job flag validation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161715",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: System crash via memory corruption in netfilter connection tracking",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
           "state": "Affected"
         },
         {
@@ -12563,18 +13279,6 @@
           "state": "Under investigation"
         },
         {
-          "package": "ose-agent-installer-api-server",
-          "state": "Affected"
-        },
-        {
-          "package": "ose-agent-installer-csr-approver",
-          "state": "Affected"
-        },
-        {
-          "package": "ose-baremetal-installer",
-          "state": "Affected"
-        },
-        {
           "package": "ose-cli-artifacts",
           "state": "Affected"
         },
@@ -12980,10 +13684,6 @@
         },
         {
           "package": "ingress-node-firewall-daemon",
-          "state": "Affected"
-        },
-        {
-          "package": "ingress-node-firewall-operator",
           "state": "Affected"
         },
         {
@@ -16863,10 +17563,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-pipeline-runtime-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -17023,10 +17719,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-workbench-codeserver-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -17148,10 +17840,6 @@
         },
         {
           "package": "odh-mod-arch-model-registry",
-          "state": "Affected"
-        },
-        {
-          "package": "odh-operator",
           "state": "Affected"
         },
         {
@@ -18633,6 +19321,90 @@
       ]
     },
     {
+      "cve": "CVE-2026-146329",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via uninitialized NVMe over Fibre Channel queues during reconnect",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146369",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via persistent network interface hang during transmit queue timeouts",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146372",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via buffer pool exhaustion in dpaa2-eth driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146384",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via improper cleanup during SCTP initialization processing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-147505",
       "cvss3": 7.5,
       "fixes": [],
@@ -18865,6 +19637,194 @@
       ]
     },
     {
+      "cve": "CVE-2026-157440",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via improper SCTP output queue reinitialization",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157441",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via improper TSO segment limits in ionic driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157469",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via improper handling of UDP GSO packet segments",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157541",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via uncleared DMA error interrupts in stmmac driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157561",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via duplicate connection creation in IPVS",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157574",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via use-after-free in Bluetooth connection handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157600",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via improper page mapping in RDMA driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157603",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via out-of-bounds write in bnxt_re driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157637",
       "cvss3": 7.5,
       "fixes": [],
@@ -18873,6 +19833,78 @@
       "severity": "Important",
       "status": "Version not specified",
       "summary": "kernel: Denial of Service via TCP socket state race condition",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157651",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via network channel stall in mlx5e driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157799",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service in MPTCP via improper SYN cookie ACK handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157840",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via improper ICMP error handling on IPv6 sockets",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -18898,6 +19930,54 @@
       "status": "Version not specified",
       "summary": "dracut: root code execution via unescaped error message written to sourced emergency hook script in die()",
       "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161618",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of service via network buffer reference count overflow",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161656",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Denial of Service via missing headroom check in skb_segment_list()",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
         {
           "package": "ose-rhel-coreos-9",
           "state": "Affected"
@@ -25197,10 +26277,6 @@
       "summary": "etcd: Denial of Service via unbounded TLS handshake goroutines",
       "unversioned_open": [
         {
-          "package": "odh-kube-rbac-proxy",
-          "state": "Affected"
-        },
-        {
           "package": "odh-kueue-controller",
           "state": "Affected"
         },
@@ -26118,10 +27194,6 @@
         },
         {
           "package": "ose-csi-external-provisioner",
-          "state": "Affected"
-        },
-        {
-          "package": "ose-docker-builder",
           "state": "Affected"
         },
         {
@@ -31099,6 +32171,30 @@
       ]
     },
     {
+      "cve": "CVE-2026-157650",
+      "cvss3": 7.3,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Information disclosure via improper packet socket ring buffer state handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157697",
       "cvss3": 7.3,
       "fixes": [],
@@ -31630,6 +32726,46 @@
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146383",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Information disclosure via a race condition in SRv6 header processing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157709",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "kernel: Out-of-bounds read in VKMS driver via integer overflow",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
           "state": "Affected"
         }
       ]
@@ -35928,7 +37064,7 @@
   ],
   "image_findings": [],
   "images": [],
-  "last_updated": "2026-12-29T22:31:28Z",
+  "last_updated": "2026-12-30T17:34:33Z",
   "open_issues": [
     {
       "cve": "CVE-2026-139281",
@@ -36311,6 +37447,50 @@
       ]
     },
     {
+      "cve": "CVE-2026-157432",
+      "cvss3": 8.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: SCSI target reservation bypass via incomplete ISID comparison",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157805",
+      "cvss3": 8.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via buffer overflow in mlx5 vDPA driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-158196",
       "cvss3": 8.8,
       "open": [],
@@ -36406,6 +37586,28 @@
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157427",
+      "cvss3": 8.4,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: host memory corruption via improper SCSI command buffer handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
           "state": "Affected"
         },
         {
@@ -36681,10 +37883,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-pipeline-runtime-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -36880,10 +38078,6 @@
         },
         {
           "package": "odh-mod-arch-model-registry",
-          "state": "Affected"
-        },
-        {
-          "package": "odh-operator",
           "state": "Affected"
         },
         {
@@ -37178,6 +38372,28 @@
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157551",
+      "cvss3": 8.2,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: SCTP authentication bypass via malformed SACK packet validation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
           "state": "Affected"
         },
         {
@@ -37525,6 +38741,42 @@
       "public_date": "2026-12-22",
       "severity": "Important",
       "summary": "tun: clear the socket file pointer on release to fix a struct file UAF",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157741",
+      "cvss3": 8.1,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Memory corruption via buffer overflow in XDP zero-copy packet handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157841",
+      "cvss3": 8.1,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via use-after-free in IPv4 multicast routing",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -39695,6 +40947,68 @@
       ]
     },
     {
+      "cve": "CVE-2026-146346",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: credential desynchronization via read-only user session keyring lookup",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146366",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Stale memory mappings via improper batched TLB flush counter handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146391",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: information disclosure via use-after-free in TAP driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-146567",
       "cvss3": 7.8,
       "open": [],
@@ -39793,6 +41107,24 @@
       ]
     },
     {
+      "cve": "CVE-2026-156717",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Memory corruption via type confusion in 6LoWPAN event handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157256",
       "cvss3": 7.8,
       "open": [],
@@ -39815,6 +41147,78 @@
       ]
     },
     {
+      "cve": "CVE-2026-157363",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: memory corruption via improper GPU memory unwinding in Intel Xe driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157373",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: local privilege escalation via relocation writes to read-only memory in i915 GPU driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157377",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "amdkfd: Use-after-free via race condition during process event counting",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157378",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via use-after-free in AMD GPU driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157382",
       "cvss3": 7.8,
       "open": [],
@@ -39828,6 +41232,46 @@
         },
         {
           "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157384",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Use-after-free in AMD GPU driver process creation error path",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157385",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Improper GPU memory unmapping via address unit mismatch",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
           "state": "Affected"
         },
         {
@@ -39947,12 +41391,316 @@
       ]
     },
     {
+      "cve": "CVE-2026-157492",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: File system corruption via improper extent block cleanup in ext4 file migration",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157562",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: out-of-bounds memory access via eBPF verifier narrow read handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157572",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via race condition in Virtual Bluetooth Controller driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157597",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Memory corruption via improper memory region re-registration in irdma driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157598",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service in mlx4 RDMA driver via memory region re-registration failure",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157601",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Out-of-bounds write in bnxt_re RoCE driver via improper page list bounds check",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157612",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Out-of-bounds memory access via improper DMA buffer validation in videobuf2",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157671",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service or privilege escalation via use-after-free in net/mlx5e IPsec event handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157678",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via use-after-free in USB xHCI driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157692",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Data corruption via integer truncation in io_uring huge page buffer coalescing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157696",
       "cvss3": 7.8,
       "open": [],
       "public_date": "2026-12-23",
       "severity": "Important",
       "summary": "kernel: Memory corruption via non-atomic page table updates in mremap",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157765",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Information disclosure via improper VMID management in KVM ARM64 nested virtualization",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157770",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "KVM arm64: information disclosure via improper page rounding in THP mapping",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157771",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Memory corruption in ARM64 KVM via race condition during memory cleanup",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157776",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Out-of-bounds kernel memory access via ARM floating-point instruction emulation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157831",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Memory corruption via improper memory mapping in vhost-vdpa",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-159452",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-24",
+      "severity": "Important",
+      "summary": "SQLite: SQLite before 3.55.0 Heap Buffer Overflow via FTS5 fts5PoslistFilterCallback()",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -39982,6 +41730,42 @@
         },
         {
           "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161615",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: CAN gateway memory corruption via improper job flag validation",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161715",
+      "cvss3": 7.8,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: System crash via memory corruption in netfilter connection tracking",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
           "state": "Affected"
         },
         {
@@ -40879,10 +42663,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-pipeline-runtime-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -41037,10 +42817,6 @@
           "state": "Affected"
         },
         {
-          "package": "odh-operator",
-          "state": "Affected"
-        },
-        {
           "package": "odh-workbench-codeserver-datascience-cpu-py312",
           "state": "Affected"
         },
@@ -41160,10 +42936,6 @@
         },
         {
           "package": "odh-mod-arch-model-registry",
-          "state": "Affected"
-        },
-        {
-          "package": "odh-operator",
           "state": "Affected"
         },
         {
@@ -42455,6 +44227,82 @@
       ]
     },
     {
+      "cve": "CVE-2026-146329",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via uninitialized NVMe over Fibre Channel queues during reconnect",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146369",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via persistent network interface hang during transmit queue timeouts",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146372",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via buffer pool exhaustion in dpaa2-eth driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146384",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via improper cleanup during SCTP initialization processing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-147505",
       "cvss3": 7.5,
       "open": [],
@@ -42677,12 +44525,294 @@
       ]
     },
     {
+      "cve": "CVE-2026-157440",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via improper SCTP output queue reinitialization",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157441",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via improper TSO segment limits in ionic driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157469",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via improper handling of UDP GSO packet segments",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157541",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via uncleared DMA error interrupts in stmmac driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157561",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via duplicate connection creation in IPVS",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157574",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via use-after-free in Bluetooth connection handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157600",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via improper page mapping in RDMA driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157603",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via out-of-bounds write in bnxt_re driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157637",
       "cvss3": 7.5,
       "open": [],
       "public_date": "2026-12-22",
       "severity": "Important",
       "summary": "kernel: Denial of Service via TCP socket state race condition",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157651",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via network channel stall in mlx5e driver",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157799",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service in MPTCP via improper SYN cookie ACK handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157840",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via improper ICMP error handling on IPv6 sockets",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161618",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of service via network buffer reference count overflow",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-161656",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Denial of Service via missing headroom check in skb_segment_list()",
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
@@ -43149,6 +45279,28 @@
       ]
     },
     {
+      "cve": "CVE-2026-157650",
+      "cvss3": 7.3,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Information disclosure via improper packet socket ring buffer state handling",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-8",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-157697",
       "cvss3": 7.3,
       "open": [],
@@ -43324,6 +45476,42 @@
       "unversioned_open": [
         {
           "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146383",
+      "cvss3": 7.1,
+      "open": [],
+      "public_date": "2026-12-22",
+      "severity": "Important",
+      "summary": "kernel: Information disclosure via a race condition in SRv6 header processing",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-157709",
+      "cvss3": 7.1,
+      "open": [],
+      "public_date": "2026-12-29",
+      "severity": "Important",
+      "summary": "kernel: Out-of-bounds read in VKMS driver via integer overflow",
+      "unversioned_open": [
+        {
+          "package": "ose-rhel-coreos-10",
+          "state": "Affected"
+        },
+        {
+          "package": "ose-rhel-coreos-9",
           "state": "Affected"
         }
       ]

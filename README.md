@@ -18,16 +18,16 @@ A daily, per-version summary of security information for Red Hat Openshift Conta
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 29, 2026 at 22:31 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/bcgov/ocp-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 30, 2026 at 17:34 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/bcgov/ocp-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| [OCP 5.0](./versions/5.0/README.md) | Full Support | 5 | 12 | 329 | [962](./versions/5.0/open-cves.md) | 0 |
-| [OCP 4.22](./versions/4.22/README.md) | Full Support | 6 | 13 | 329 | [962](./versions/4.22/open-cves.md) | 0 |
-| [OCP 4.21](./versions/4.21/README.md) | Maintenance Support | 6 | 12 | 329 | [962](./versions/4.21/open-cves.md) | 0 |
-| [OCP 4.20](./versions/4.20/README.md) | Maintenance Support | 6 | 12 | 329 | [962](./versions/4.20/open-cves.md) | 0 |
-| [OCP 4.19](./versions/4.19/README.md) | Maintenance Support | 6 | 13 | 329 | [962](./versions/4.19/open-cves.md) | 0 |
-| [OCP 4.18](./versions/4.18/README.md) | Extended Support | 5 | 12 | 329 | [962](./versions/4.18/open-cves.md) | 0 |
+| [OCP 5.0](./versions/5.0/README.md) | Full Support | 5 | 12 | 383 | [1016](./versions/5.0/open-cves.md) | 0 |
+| [OCP 4.22](./versions/4.22/README.md) | Full Support | 6 | 13 | 383 | [1016](./versions/4.22/open-cves.md) | 0 |
+| [OCP 4.21](./versions/4.21/README.md) | Maintenance Support | 6 | 12 | 383 | [1016](./versions/4.21/open-cves.md) | 0 |
+| [OCP 4.20](./versions/4.20/README.md) | Maintenance Support | 6 | 12 | 383 | [1016](./versions/4.20/open-cves.md) | 0 |
+| [OCP 4.19](./versions/4.19/README.md) | Maintenance Support | 6 | 13 | 383 | [1016](./versions/4.19/open-cves.md) | 0 |
+| [OCP 4.18](./versions/4.18/README.md) | Extended Support | 5 | 12 | 383 | [1016](./versions/4.18/open-cves.md) | 0 |
 
 ### Recent security bulletins
 
